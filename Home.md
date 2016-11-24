@@ -7,7 +7,7 @@ Docker Realtime Orchestration is used for Realtime backend/processor orchestrati
 
 ## Stopping containers
 
-Run from <root> dir of the repository.
+Run from [root] dir of the repository.
 
 ```
 make rm
