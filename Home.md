@@ -3,7 +3,7 @@ Welcome to the docker-realtime-orchestration wiki!
 
 # Deployment Notes
 
-Docker Realtime Orchestration is used for Realtime backend/processor orchestration. All servidces were run inside docker. Deployment services were running and built using Makefile. You can view Makefile for list of available instructions.
+Docker Realtime Orchestration is used for Realtime backend/processor orchestration. All services were run inside docker. Deployment services were running and built using Makefile. You can view Makefile for list of available instructions.
 
 ## Stopping containers
 
